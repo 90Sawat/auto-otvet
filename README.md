@@ -174,7 +174,7 @@
 ```text
 auto-otvet/
 ├── auto-otvet.plugin    # готовый плагин для установки
-├── meow_reply.py        # тот же код для чтения и правок
+├── auto-otvet.py        # тот же код для чтения и правок
 ├── extera-plugins.json  # индекс каталога плагинов exteraGram
 ├── icon.jpg             # логотип
 ├── README.md

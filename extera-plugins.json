@@ -8,7 +8,7 @@
       "name": "auto-otvet",
       "version": "1.2",
       "file": "auto-otvet.plugin",
-      "sha256": "bb795ffc6f0354a4f2d372a609b93e57c99a459be25a8cafb08fc0208b8045f9",
+      "sha256": "1d2eaef50cd9326ad831bd4a59c8a5b5a5938224c5c3b6e9f96b3c55cc33b77d",
       "size": 43202,
       "description": "Автоответчик для exteraGram: триггеры, личные пресеты, глобальный режим, случайные варианты ответа и Premium-эмодзи.",
       "author": "@Dr_Garanyan",
@@ -16,7 +16,7 @@
         "chats",
         "fun"
       ],
-      "updated_at": "2026-12-15T03:00:00+00:00"
+      "updated_at": "2026-12-15T04:00:00+00:00"
     }
   ]
 }

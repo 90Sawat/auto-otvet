@@ -65,7 +65,7 @@ class TelegramNotificationObserver:
             pass
 
 
-class MeowReply(BasePlugin):
+class AutoOtvet(BasePlugin):
     strings = {
         "enabled": "✅ auto-otvet включен (Общий режим)",
         "enabled_global": "✅ auto-otvet включен (Общий режим)\n🌍 Глобальный режим активен — ответы уже работают во всех чатах.",
