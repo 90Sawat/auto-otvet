@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "name": "Meow Reply",
+  "homepage": "https://github.com/90Sawat/auto-otvet",
+  "plugins": [
+    {
+      "id": "meow_reply",
+      "name": "Meow Reply",
+      "version": "1.1",
+      "file": "meow_reply.plugin",
+      "sha256": "7fd40e94b0f3d01f306b6c56adad802f3681164d9db55e03d8958c0560148de4",
+      "size": 43313,
+      "description": "Автоответчик: триггеры, личные пресеты, глобальный режим, варианты ответа через |, Premium-эмодзи, антиспам.",
+      "author": "@mefplugins",
+      "category": [
+        "chats",
+        "fun"
+      ],
+      "updated_at": "2026-12-15T00:00:00+00:00"
+    }
+  ]
+}
