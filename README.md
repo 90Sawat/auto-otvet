@@ -1,6 +1,8 @@
+<p align="center"><img src="icon.jpg" width="220" alt="auto-otvet"></p>
+
 # auto-otvet
 
-[![Версия](https://img.shields.io/badge/версия-1.1-blue)](https://github.com/90Sawat/auto-otvet)
+[![Версия](https://img.shields.io/badge/версия-1.2-blue)](https://github.com/90Sawat/auto-otvet)
 [![Платформа](https://img.shields.io/badge/exteraGram-11.12.0%2B-2CA5E0)](https://github.com/90Sawat/auto-otvet)
 [![Лицензия](https://img.shields.io/badge/лицензия-MIT-green)](LICENSE)
 
@@ -174,6 +176,7 @@ auto-otvet/
 ├── meow_reply.plugin    # готовый плагин для установки
 ├── meow_reply.py        # тот же код для чтения и правок
 ├── extera-plugins.json  # индекс каталога плагинов exteraGram
+├── icon.jpg             # логотип
 ├── README.md
 └── LICENSE
 ```
@@ -184,4 +187,4 @@ auto-otvet/
 
 [MIT](LICENSE) — делай что хочешь, только не продавай как своё.
 
-Авторы: [@mefplugins](https://t.me/mefplugins) / [@dauntupoy](https://t.me/dauntupoy).
+Автор: [@Dr_Garanyan](https://t.me/Dr_Garanyan).

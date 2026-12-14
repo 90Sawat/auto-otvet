@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "name": "Meow Reply",
+  "name": "auto-otvet",
   "homepage": "https://github.com/90Sawat/auto-otvet",
   "plugins": [
     {
       "id": "meow_reply",
-      "name": "Meow Reply",
-      "version": "1.1",
+      "name": "auto-otvet",
+      "version": "1.2",
       "file": "meow_reply.plugin",
-      "sha256": "7fd40e94b0f3d01f306b6c56adad802f3681164d9db55e03d8958c0560148de4",
-      "size": 43313,
-      "description": "Автоответчик: триггеры, личные пресеты, глобальный режим, варианты ответа через |, Premium-эмодзи, антиспам.",
-      "author": "@mefplugins",
+      "sha256": "bb795ffc6f0354a4f2d372a609b93e57c99a459be25a8cafb08fc0208b8045f9",
+      "size": 43202,
+      "description": "Автоответчик для exteraGram: триггеры, личные пресеты, глобальный режим, случайные варианты ответа и Premium-эмодзи.",
+      "author": "@Dr_Garanyan",
       "category": [
         "chats",
         "fun"
       ],
-      "updated_at": "2026-12-15T00:00:00+00:00"
+      "updated_at": "2026-12-15T03:00:00+00:00"
     }
   ]
 }

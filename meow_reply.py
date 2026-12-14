@@ -1,8 +1,8 @@
 __id__ = "meow_reply"
-__name__ = "Meow Reply"
-__version__ = "1.1"
-__author__ = "@mefplugins/@dauntupoy & Gemini & Kimi k2.6 High"
-__description__ = "Автоответчик с триггерами, пресетами и глобальным режимом. Не знаешь как использовать? Заходи в настройки плагина и нажми на кнопку «Как использовать?»"
+__name__ = "auto-otvet"
+__version__ = "1.2"
+__author__ = "@Dr_Garanyan"
+__description__ = "Автоответчик для exteraGram: триггеры, личные пресеты, глобальный режим, случайные варианты ответа и Premium-эмодзи."
 __min_version__ = "11.12.0"
 __icon__ = "gadalka333/0"
 __category__ = ["chats"]
@@ -67,9 +67,9 @@ class TelegramNotificationObserver:
 
 class MeowReply(BasePlugin):
     strings = {
-        "enabled": "✅ MeowReply включен (Общий режим)",
-        "enabled_global": "✅ MeowReply включен (Общий режим)\n🌍 Глобальный режим активен — ответы уже работают во всех чатах.",
-        "disabled": "🚫 MeowReply выключен для этого чата",
+        "enabled": "✅ auto-otvet включен (Общий режим)",
+        "enabled_global": "✅ auto-otvet включен (Общий режим)\n🌍 Глобальный режим активен — ответы уже работают во всех чатах.",
+        "disabled": "🚫 auto-otvet выключен для этого чата",
         "disabled_global": "🚫 Чат убран из активных.\n🌍 Но глобальный режим включен — плагин продолжит отвечать здесь. Отключить: .auto global off",
         "global_on": "🌍 Глобальный режим ВКЛЮЧЕН.\nПлагин отвечает во всех чатах, добавлять их через .auto on не нужно.",
         "global_off": "📍 Глобальный режим ВЫКЛЮЧЕН.\nПлагин работает только в чатах, добавленных через .auto on.",
@@ -96,7 +96,7 @@ class MeowReply(BasePlugin):
         "no_args": "⚠️ Ошибка синтаксиса.\n.auto add фраза - ответ",
         "empty_list": "⚠️ Список пуст ({})",
         "variants_added": "🎲 Вариантов ответа: {} (выбирается случайно)",
-        "stats": "⚙️ MeowReply v{}\n\n🌍 Глобальный режим: {}\n📊 Активных чатов: {}\n🔸 Общих триггеров: {}\n👤 Личных пресетов: {}",
+        "stats": "⚙️ auto-otvet v{}\n\n🌍 Глобальный режим: {}\n📊 Активных чатов: {}\n🔸 Общих триггеров: {}\n👤 Личных пресетов: {}",
         "wword_enabled": "✅ Только целые слова: вкл",
         "wword_disabled": "🚫 Только целые слова: выкл",
         "wword_default": "🔄 Только целые слова: по умолчанию",
@@ -109,7 +109,7 @@ class MeowReply(BasePlugin):
         "mode_set": "✅ Режим ответа: {}",
         "mode_default": "🔄 Режим ответа: по умолчанию",
         "mode_invalid": "⚠️ Режим: 0, 1 или 2",
-        "help_text": "🌟 MeowReply v1.1\n\n"
+        "help_text": "🌟 auto-otvet v1.2\n\n"
         "🌍 ГЛОБАЛЬНЫЙ РЕЖИМ:\n"
         "• По умолчанию включен — плагин отвечает во всех чатах.\n"
         "• .auto global on / off — включить или выключить\n"
@@ -151,7 +151,7 @@ class MeowReply(BasePlugin):
 
     def create_settings(self):
         return [
-            Header("Настройки MeowReply"),
+            Header("Настройки auto-otvet"),
             Switch("all_chats", "Во всех чатах автоматически", True, icon="msg_info"),
             Switch("whole_words", "Только целые слова", True, icon="msg_spellcheck"),
             Switch("react_own", "Отвечать на свои сообщения", False, icon="msg_user"),
