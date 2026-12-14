@@ -1,4 +1,4 @@
-__id__ = "meow_reply"
+__id__ = "auto-otvet"
 __name__ = "auto-otvet"
 __version__ = "1.2"
 __author__ = "@Dr_Garanyan"

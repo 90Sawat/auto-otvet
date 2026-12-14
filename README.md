@@ -22,13 +22,13 @@
 
 **Способ 2 — скачать файл:**
 
-[⬇️ Скачать meow_reply.plugin](https://github.com/90Sawat/auto-otvet/raw/main/meow_reply.plugin)
+[⬇️ Скачать auto-otvet.plugin](https://github.com/90Sawat/auto-otvet/raw/main/auto-otvet.plugin)
 
 Открой скачанный файл — exteraGram предложит установить плагин.
 
 **Способ 3 — вручную:**
 
-1. Скачай `meow_reply.plugin` из репозитория.
+1. Скачай `auto-otvet.plugin` из репозитория.
 2. Настройки → Плагины → **+** → выбери файл.
 3. Включи плагин и зайди в его настройки — там кнопка **«Как использовать?»** с краткой шпаргалкой.
 
@@ -173,7 +173,7 @@
 
 ```text
 auto-otvet/
-├── meow_reply.plugin    # готовый плагин для установки
+├── auto-otvet.plugin    # готовый плагин для установки
 ├── meow_reply.py        # тот же код для чтения и правок
 ├── extera-plugins.json  # индекс каталога плагинов exteraGram
 ├── icon.jpg             # логотип

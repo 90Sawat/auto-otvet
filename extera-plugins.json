@@ -4,10 +4,10 @@
   "homepage": "https://github.com/90Sawat/auto-otvet",
   "plugins": [
     {
-      "id": "meow_reply",
+      "id": "auto-otvet",
       "name": "auto-otvet",
       "version": "1.2",
-      "file": "meow_reply.plugin",
+      "file": "auto-otvet.plugin",
       "sha256": "bb795ffc6f0354a4f2d372a609b93e57c99a459be25a8cafb08fc0208b8045f9",
       "size": 43202,
       "description": "Автоответчик для exteraGram: триггеры, личные пресеты, глобальный режим, случайные варианты ответа и Premium-эмодзи.",
