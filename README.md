@@ -1,4 +1,4 @@
-# 🐾 Meow Reply
+# auto-otvet
 
 [![Версия](https://img.shields.io/badge/версия-1.1-blue)](https://github.com/90Sawat/auto-otvet)
 [![Платформа](https://img.shields.io/badge/exteraGram-11.12.0%2B-2CA5E0)](https://github.com/90Sawat/auto-otvet)
