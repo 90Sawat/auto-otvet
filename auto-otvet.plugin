@@ -4,7 +4,7 @@ __version__ = "1.2"
 __author__ = "@Dr_Garanyan"
 __description__ = "Автоответчик для exteraGram: триггеры, личные пресеты, глобальный режим, случайные варианты ответа и Premium-эмодзи."
 __min_version__ = "11.12.0"
-__icon__ = "gadalka333/0"
+__icon__ = "icon.jpg"
 __category__ = ["chats"]
 
 import json
